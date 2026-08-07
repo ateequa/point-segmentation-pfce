@@ -2,9 +2,6 @@
 loveda_raw/
 *.tif
 *.tiff
-*.png
-*.jpg
-*.jpeg
 *.npy
 *.npz
 *.h5
